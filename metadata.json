@@ -1,0 +1,6 @@
+{
+  "name": "Wiek Nowoczesności: Symulator Prezydenta",
+  "description": "Strategiczny symulator geopolityczny inspirowany WN 2. Zarządzaj państwem, gospodarką, ministerstwami, armią i dyplomacją na interaktywnej mapie świata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
